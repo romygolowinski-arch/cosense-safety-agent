@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CoSense – Safety Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=Noto+Sans+Hebrew:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>CoSense</h1>
+      <p class="tagline">Safety agent: harmful content & behavior change</p>
+    </header>
+
+    <section class="card scan-card">
+      <h2>Scan text</h2>
+      <p class="hint">English and Hebrew supported. Detects bullying, threats, self-harm, and related phrases.</p>
+      <textarea id="scanInput" rows="4" placeholder="Paste or type text to scan…"></textarea>
+      <div class="actions">
+        <button type="button" id="scanBtn">Scan</button>
+      </div>
+      <div id="scanResult" class="result" aria-live="polite"></div>
+    </section>
+
+    <section class="card demo-card">
+      <h2>Full demo</h2>
+      <p class="hint">Runs the full demo: content scan (EN + Hebrew), safe text, and behavior baseline (“chatty → silent”).</p>
+      <div class="actions">
+        <button type="button" id="demoBtn">Run full demo</button>
+      </div>
+      <pre id="demoOutput" class="demo-output" aria-live="polite"></pre>
+    </section>
+
+    <footer>
+      <p>Output is UTF-8; Hebrew displays correctly in browser.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

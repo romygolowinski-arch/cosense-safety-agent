@@ -1,0 +1,22 @@
+{
+  "name": "cosense-safety-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "tsx demo/demo.ts",
+    "start": "tsx demo/demo.ts",
+    "frontend": "tsx server.ts",
+    "build:netlify": "node scripts/build-netlify-functions.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^5.1.2",
+    "@types/express": "^4.17.21",
+    "esbuild": "^0.27.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.3.0"
+  }
+}
